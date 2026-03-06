@@ -1,0 +1,49 @@
+Aditya Srivastava
+1BO22IC002
+Product Analyst
+6th March
+
+OVERVIEW
+The problem describes that HSR Motors receives leads from multiple sources such as social media platforms, their website, and offline events, but currently manages them using spreadsheets. This makes it difficult for the sales team to collaborate in real time, track lead progress efficiently, and for business managers to quickly analyze lead performance.
+
+My approach was to design a centralized lead management web application (LeadDrive CRM) that simplifies how leads are tracked and managed. The solution focuses on creating clear workflows for the sales team to view leads, update customer interactions, and manage lead status, while also providing a dashboard for business managers to monitor lead data and overall performance.
+
+FEATURES
+1. Sales Performance Dashboard
+   - Centralized view of key metrics: Total Leads Today, Conversion Rate, Pending Follow-ups, and Test Drives Set.
+   - Interactive charts: Inbound Lead Velocity (Area Chart), Team Conversion Audit (Bar Chart), Attribution Channels (Pie Chart), and Sales Journey Conversion (Funnel Chart).
+   - Use-case: Business managers use this to monitor real-time performance and identify bottlenecks in the sales funnel.
+
+2. Sales Terminal (Lead Listing/Pipeline)
+   - Real-time lead tracking with multi-parameter filtering (Status, Source) and instant search.
+   - Detailed lead cards showing priority level, car model interest, last contact, and quick action buttons (View Profile, Initiate Call).
+   - Use-case: Sales teams use this to organize their daily tasks and prioritize high-value prospects.
+
+3. Kanban Lead Pipeline
+   - Visual drag-and-drop interface for managing leads across different stages (New, Contacted, Interested, Test Drive, Negotiation, Won/Lost).
+   - Use-case: Sales representatives can visually track their progress with each customer and move them through the lifecycle intuitively.
+
+4. 360-Degree Lead Profile
+   - Comprehensive view of customer details, car model interest, timeline of interactions, and contact history.
+   - Actionable buttons for direct communication and status updates.
+   - Use-case: Enables sales staff to have informed conversations with customers by having all historical context in one place.
+
+WIREFRAME / MOCKUP / PROTOTYPE
+(Note: The application is built as a functional React web application. Screenshots of the 4 main screens are listed below in the user flow.)
+
+USER FLOW
+Step 1: Dashboard Insights
+Upon logging in, the Admin/Manager sees the 'Sales Performance' dashboard. This provides a strategic overview of how many leads are coming in and which channels (Facebook, Google, etc.) are performing best.
+
+Step 2: Lead Management
+The sales representative navigates to the 'Leads' tab (Sales Terminal) to see the full list of prospects. They can search for a specific customer or filter by 'High' priority to focus on urgent deals.
+
+Step 3: Interactive Pipeline
+Switching to the 'Pipeline' view, the user sees a Kanban board. As a customer completes a test drive, the user simply drags the lead card from the 'Interested' column to the 'Test Drive' column, automatically updating the system.
+
+Step 4: Detailed Engagement
+By clicking on a lead, the user enters the 'Lead Profile' page. Here, they can see exactly which car model the customer is interested in (e.g., Nexon EV, Harrier), view their last interaction, and prepare for the next follow-up call.
+
+OTHER LINKS
+- Source Code Repository: (Anyone with the link can access the codebase in the current project directory)
+- Project Structure: Built using React, Vite, Tailwind CSS, Lucide Icons, and Recharts.
